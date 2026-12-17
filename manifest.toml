@@ -8,7 +8,7 @@ description.gl = "Cliente para Matrix que pon o foco na simplicidade, elegancia 
 description.ca = "Client de Matrix amb un focus en una interfície simple, elegant i segura"
 description.fr = "Client matrix orienté simplicité, élégance et sécurité"
 
-version = "5.0.2~ynh1"
+version = "5.0.3~ynh1"
 
 maintainers = ["Salamandar"]
 
@@ -66,8 +66,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/cinnyapp/cinny/releases/download/v5.0.2/cinny-v5.0.2.tar.gz"
-    sha256 = "5b96a2e890cef541f0aae016b7c5358d397ad59fa489317c803a64008d623d40"
+    url = "https://github.com/cinnyapp/cinny/releases/download/v5.0.3/cinny-v5.0.3.tar.gz"
+    sha256 = "e01230b452446c41146e11e13e59afb1d797df3e8a8c78d517a56ddb4fa8ea52"
     
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "cinny-v.*.tar.gz$"
