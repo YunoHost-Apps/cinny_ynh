@@ -37,9 +37,9 @@ ram.runtime = "50M"
     [install.domain]
     type = "domain"
 
-    # [install.path]
-    # type = "path"
-    # default = "/cinny"
+    [install.path]
+    type = "path"
+    default = "/cinny"
 
     [install.default_home_server]
     ask.en = "Choose a default Matrix server for Cinny's login"
@@ -71,6 +71,13 @@ ram.runtime = "50M"
     
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "cinny-v.*.tar.gz$"
+
+    [resources.sources.ynh_build]
+    url = "https://github.com/oleole39/cinny_ynh/releases/download/v5.0.3/cinny_v5.0.3_ynh.zip"
+    sha256 = "ce8202fc9d0fcb57b096c6669bf1424688f00e2b8c0c01123d56c8254a8f0825"
+    format = "zip"
+    extract = true
+    in_subdir = true
 
     [resources.system_user]
 
